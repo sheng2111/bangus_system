@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite
+data/
+datasets/
+runs/
+*.pt
+*.mp4
+*.zip

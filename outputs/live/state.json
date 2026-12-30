@@ -1,0 +1,49 @@
+{
+  "run_id": "run_20261103_230059",
+  "pid": 11800,
+  "camera_name": "E2E Cage",
+  "source": "C:\\Users\\Asus\\Downloads\\4th YEAR\\Bentulan\\bangus_system\\data\\sample.mp4",
+  "source_type": "file",
+  "status": "processing",
+  "message": "Monitoring live",
+  "frames_processed": 45,
+  "fish_detected": 0,
+  "fish_tracked": 0,
+  "unique_tracks": 0,
+  "suspected_events": 0,
+  "confirmed_events": 0,
+  "fps": 0.65,
+  "latency_ms": 736.8,
+  "last_frame_at": "2026-11-03T23:02:02",
+  "started_at": "2026-11-03T23:00:59",
+  "stream_port": 8791,
+  "stream_url": "http://127.0.0.1:8791/stream.mjpg",
+  "reconnect_attempts": 0,
+  "stages": {
+    "camera": {
+      "status": "connected",
+      "message": "720x1280"
+    },
+    "frames": {
+      "status": "receiving",
+      "message": "Frames are arriving"
+    },
+    "detection": {
+      "status": "processing",
+      "message": "YOLO is running"
+    },
+    "tracking": {
+      "status": "active",
+      "message": "0 fish being followed"
+    },
+    "analysis": {
+      "status": "active",
+      "message": "0 mortality events"
+    },
+    "database": {
+      "status": "synced",
+      "message": "Ready to save events"
+    }
+  },
+  "updated_at": "2026-11-03T23:02:02"
+}

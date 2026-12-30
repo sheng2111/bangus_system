@@ -1,0 +1,7 @@
+tracker_type: bytetrack
+track_high_thresh: 0.25 # confident detections used for first matching
+track_low_thresh: 0.1 # weaker detections used to keep existing tracks alive
+new_track_thresh: 0.25 # confidence needed to start a new track
+track_buffer: 90 # frames to remember a lost track (~3.5 s at 25 FPS)
+match_thresh: 0.8 # how strict the box matching is
+fuse_score: True

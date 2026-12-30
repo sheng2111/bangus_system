@@ -1,0 +1,430 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap");
+:root {
+  --deep: #08324a;
+  --ocean: #0b6e8a;
+  --teal: #0e8fa3;
+  --foam: #d9f2f0;
+  --mist: #eef6f8;
+  --ink: #0b2b3c;
+  --muted: #5f7a88;
+  --line: #d6e6ec;
+  --coral: #e4572e;
+  --amber: #f2a541;
+  --kelp: #2e9e6b;
+}
+.stApp {
+  font-family: "Nunito Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+}
+[data-testid="stMainBlockContainer"],
+[data-testid="stAppViewBlockContainer"],
+.stMainBlockContainer,
+.block-container {
+  padding: 1.2rem 2rem 3rem !important;
+  max-width: 1800px !important;
+}
+#MainMenu,
+footer {
+  visibility: hidden;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: linear-gradient(120deg, #08324a 0%, #0b6e8a 60%, #0e8fa3 100%);
+  color: #ffffff;
+  padding: 1.8rem 1.8rem 3.4rem;
+  border-radius: 20px;
+  margin-bottom: 1.1rem;
+}
+.hero-text {
+  position: relative;
+  z-index: 1;
+}
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #9fe3e0;
+}
+.hero-title {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-top: 0.25rem;
+}
+.hero-sub {
+  font-size: 1.02rem;
+  opacity: 0.88;
+  margin-top: 0.35rem;
+}
+.hero-meta {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: 0.7rem;
+}
+.hero-fish {
+  position: relative;
+  z-index: 1;
+  opacity: 0.95;
+}
+.hero-fish svg {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+.wave {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 46px;
+}
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+.b1 {
+  width: 74px;
+  height: 74px;
+  right: 24%;
+  top: -20px;
+}
+.b2 {
+  width: 34px;
+  height: 34px;
+  right: 11%;
+  bottom: 52px;
+}
+.b3 {
+  width: 18px;
+  height: 18px;
+  right: 32%;
+  bottom: 64px;
+}
+.status {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.3rem;
+  border-radius: 16px;
+  border: 2px solid;
+  margin-bottom: 1.4rem;
+}
+.status-icon {
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.75);
+}
+.status-title {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+.status-text {
+  font-size: 0.95rem;
+  margin-top: 0.1rem;
+}
+.status-calm {
+  background: #e3f6ee;
+  border-color: #2e9e6b;
+  color: #0b4f32;
+}
+.status-watch {
+  background: #fff3db;
+  border-color: #f2a541;
+  color: #6b4300;
+}
+.status-alert {
+  background: #fde6e1;
+  border-color: #e4572e;
+  color: #8a2410;
+}
+.section-head {
+  margin: 0.3rem 0 0.7rem;
+}
+.section-title {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--deep);
+}
+.section-sub {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-top: 0.1rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+.kpi {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--teal);
+  box-shadow: 0 1px 3px rgba(8, 50, 74, 0.07);
+}
+.kpi-label {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-weight: 700;
+}
+.kpi-value {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--deep);
+  line-height: 1.2;
+  margin-top: 0.2rem;
+}
+.kpi-sub {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-top: 0.1rem;
+}
+.trend {
+  border-left-color: var(--ocean);
+}
+.bar-track {
+  height: 8px;
+  background: #e1eef2;
+  border-radius: 999px;
+  margin: 0.7rem 0 0.55rem;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0e8fa3, #0b6e8a);
+  border-radius: 999px;
+}
+.delta {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.delta.up {
+  color: #b8341a;
+}
+.delta.down {
+  color: #1e7f52;
+}
+.delta.flat {
+  color: var(--muted);
+}
+.note {
+  color: var(--muted);
+  font-size: 0.78rem;
+  margin: -0.8rem 0 1.4rem;
+}
+.chip {
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-left: 0.45rem;
+}
+.nophoto {
+  background: var(--foam);
+  color: var(--muted);
+  border-radius: 10px;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+.empty {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 1.4rem;
+}
+.empty svg {
+  width: 90px;
+  height: auto;
+  margin-bottom: 0.6rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+}
+.brand svg {
+  width: 54px;
+  height: auto;
+  flex: 0 0 auto;
+}
+.brand-name {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-weight: 700;
+  color: var(--deep);
+  line-height: 1.2;
+}
+.brand-tag {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.foot {
+  margin-top: 1.6rem;
+  padding: 1rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Page header ---------- */
+.page-head {
+  margin: 0.2rem 0 1rem;
+}
+.page-head h1 {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--deep);
+  margin: 0;
+  line-height: 1.2;
+}
+.page-sub {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-top: 0.25rem;
+}
+
+/* ---------- Status pills ---------- */
+.pill {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ---------- Pipeline stages ---------- */
+.stage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.4rem;
+}
+.stage-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  box-shadow: 0 1px 3px rgba(8, 50, 74, 0.07);
+}
+.stage-name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+.stage-message {
+  font-size: 0.84rem;
+  color: var(--ink);
+  margin-top: 0.4rem;
+}
+
+/* ---------- Live video ---------- */
+.video-wrap {
+  background: #06222f;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  margin-bottom: 0.6rem;
+  display: flex;
+  justify-content: center;
+}
+.live-video {
+  width: 100%;
+  max-height: 620px;
+  object-fit: contain;
+  display: block;
+}
+
+/* ---------- Log rows ---------- */
+.log-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.45rem 0.2rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.88rem;
+}
+.log-message {
+  flex: 1 1 auto;
+  color: var(--ink);
+}
+.log-time {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+/* ---------- Demo data warning ---------- */
+.demo-banner {
+  background: #fff3db;
+  border: 2px solid var(--amber);
+  color: #6b4300;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+}
+.demo-banner b {
+  margin-right: 0.4rem;
+}
+
+.empty-hint {
+  font-size: 0.86rem;
+  margin-top: 0.35rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .kpi-value {
+    font-size: 1.55rem;
+  }
+  .hero {
+    padding: 1.3rem 1.2rem 3rem;
+  }
+  .hero-title {
+    font-size: 1.5rem;
+  }
+  .hero-fish svg {
+    width: 92px;
+  }
+  .log-row {
+    flex-wrap: wrap;
+  }
+}

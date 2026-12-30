@@ -1,0 +1,49 @@
+{
+  "run_id": "run_20261103_232104",
+  "pid": 8096,
+  "camera_name": "E2E Cage",
+  "source": "C:\\Users\\Asus\\Downloads\\4th YEAR\\Bentulan\\bangus_system\\data\\sample.mp4",
+  "source_type": "file",
+  "status": "stopped",
+  "message": "The monitoring worker was stopped",
+  "frames_processed": 0,
+  "fish_detected": 0,
+  "fish_tracked": 0,
+  "unique_tracks": 0,
+  "suspected_events": 0,
+  "confirmed_events": 0,
+  "fps": 0.0,
+  "latency_ms": 0.0,
+  "last_frame_at": null,
+  "started_at": "2026-11-03T23:21:04",
+  "stream_port": 8791,
+  "stream_url": "http://127.0.0.1:8791/stream.mjpg",
+  "reconnect_attempts": 0,
+  "stages": {
+    "camera": {
+      "status": "disconnected",
+      "message": "The worker was stopped"
+    },
+    "frames": {
+      "status": "idle",
+      "message": "No frames are arriving"
+    },
+    "detection": {
+      "status": "idle",
+      "message": "Not started"
+    },
+    "tracking": {
+      "status": "idle",
+      "message": "Not started"
+    },
+    "analysis": {
+      "status": "idle",
+      "message": "Not started"
+    },
+    "database": {
+      "status": "synced",
+      "message": "Ready to save events"
+    }
+  },
+  "updated_at": "2026-11-03T23:21:59"
+}
